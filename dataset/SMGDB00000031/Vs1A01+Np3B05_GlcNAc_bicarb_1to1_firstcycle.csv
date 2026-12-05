@@ -1,0 +1,23 @@
+Time (hours),Biological Replicate,Compartment,Community pH,Community OD (OD600),Neptunomonas phycotrophica sp. 3B05 PC (CFUs/mL),Vibrio splendidus sp. 1A01 PC (CFUs/mL),N-acetyl-D-glucosamine (mM),acetate (mM)
+0.12,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,,0.018,,,,
+0.38,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,7.68,0.021,8700000.0,8570000.0,4.9,0.01
+1.68,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,,0.042,,,,
+2.75,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,7.23,0.083,24700000.0,34700000.0,4.51,0.23
+3.92,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,,0.18,,,,
+4.53,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,6.78,0.237,53000000.0,118000000.0,3.42,1.26
+5.27,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,,0.395,,,,
+5.45,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,6.15,0.406,82500000.0,233000000.0,2.25,2.52
+5.73,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,,0.444,,,,
+6.02,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,5.43,0.466,,,,
+6.28,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,5.18,,100000000.0,366000000.0,1.42,3.24
+7.02,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,4.98,0.488,,,,
+8.75,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,4.82,0.503,,,,
+9.15,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,4.8,0.506,122000000.0,310000000.0,0.63,4.21
+12.67,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,4.79,0.464,71200000.0,67900000.0,,
+12.92,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,,,,,0.197,4.608
+16.95,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,4.85,0.439,121000000.0,2350000.0,,
+17.22,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,,,,,0.16,4.627
+21.03,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,5.04,0.442,79100000.0,625000.0,,
+21.37,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,,,,,0.153,4.482
+24.2,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,5.34,0.447,95800000.0,230000.0,,
+24.52,Vs1A01+Np3B05_GlcNAc_bicarb_1to1_firstcycle_1,tubeS,,,,,0.149,4.078

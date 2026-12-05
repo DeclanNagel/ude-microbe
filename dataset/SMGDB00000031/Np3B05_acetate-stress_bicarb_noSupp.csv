@@ -1,0 +1,11 @@
+Time (hours),Biological Replicate,Compartment,Community pH,Community OD (OD600),acetate (mM)
+0.12,Np3B05_acetate-stress_bicarb_noSupp_1,tubLB,4.88,0.116,4.523
+1.15,Np3B05_acetate-stress_bicarb_noSupp_1,tubLB,4.88,0.126,4.476
+2.18,Np3B05_acetate-stress_bicarb_noSupp_1,tubLB,4.88,0.128,4.482
+3.23,Np3B05_acetate-stress_bicarb_noSupp_1,tubLB,4.89,0.13,4.449
+4.28,Np3B05_acetate-stress_bicarb_noSupp_1,tubLB,4.91,0.134,4.378
+5.1,Np3B05_acetate-stress_bicarb_noSupp_1,tubLB,4.91,0.134,4.331
+6.07,Np3B05_acetate-stress_bicarb_noSupp_1,tubLB,4.95,0.133,4.284
+6.91,Np3B05_acetate-stress_bicarb_noSupp_1,tubLB,4.96,0.135,4.203
+7.62,Np3B05_acetate-stress_bicarb_noSupp_1,tubLB,4.97,0.14,4.205
+8.2,Np3B05_acetate-stress_bicarb_noSupp_1,tubLB,5.0,0.142,4.195

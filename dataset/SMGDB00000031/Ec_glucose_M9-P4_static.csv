@@ -1,0 +1,16 @@
+Time (hours),Biological Replicate,Compartment,Community pH,Community OD (OD600),acetate (mM),ethanol (mM),formate (mM),lactate (mM),pyruvate (mM),succinate (mM)
+0.0,Ec_glucose_M9-P4_static_1,well2,6.758,0.01,0.004,0.044,0.016,0.0,0.0,0.0
+1.895,Ec_glucose_M9-P4_static_1,well2,6.754,0.022,0.063,0.015,0.049,0.0,0.0,0.0
+2.7631,Ec_glucose_M9-P4_static_1,well2,6.742,0.044,,,,,,
+3.3567,Ec_glucose_M9-P4_static_1,well2,6.741,0.062,0.182,0.047,0.053,0.0,0.0,0.0
+4.1653,Ec_glucose_M9-P4_static_1,well2,6.709,0.095,,,,,,
+4.8569,Ec_glucose_M9-P4_static_1,well2,6.666,0.13,,,,,,
+5.2361,Ec_glucose_M9-P4_static_1,well2,6.634,0.153,0.94,0.424,1.058,0.0,0.0,0.015
+5.6361,Ec_glucose_M9-P4_static_1,well2,6.578,0.179,,,,,,
+5.9497,Ec_glucose_M9-P4_static_1,well2,6.527,0.204,1.503,0.487,1.972,0.0,0.0,0.053
+6.4756,Ec_glucose_M9-P4_static_1,well2,6.368,0.242,,,,,,
+7.23,Ec_glucose_M9-P4_static_1,well2,6.03,0.289,2.598,1.198,3.803,0.224,0.047,0.168
+7.6908,Ec_glucose_M9-P4_static_1,well2,5.683,0.323,2.788,1.584,4.097,0.324,0.097,0.185
+8.3989,Ec_glucose_M9-P4_static_1,well2,5.096,0.331,3.121,1.598,4.527,0.572,0.196,0.217
+9.5567,Ec_glucose_M9-P4_static_1,well2,4.566,0.316,3.48,1.607,4.789,0.92,0.314,0.25
+10.5069,Ec_glucose_M9-P4_static_1,well2,4.446,0.31,3.702,1.635,4.886,1.035,0.412,0.264

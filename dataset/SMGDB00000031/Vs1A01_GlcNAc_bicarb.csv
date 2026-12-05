@@ -1,0 +1,16 @@
+Time (hours),Biological Replicate,Compartment,Community pH,Community OD (OD600),N-acetyl-D-glucosamine (mM),acetate (mM),lactate (mM),pyruvate (mM)
+0.07,Vs1A01_GlcNAc_bicarb_1,tubLB,,0.01,,,,
+0.23,Vs1A01_GlcNAc_bicarb_1,tubLB,7.63,0.012,4.936,0.031,0.014,0.0
+1.37,Vs1A01_GlcNAc_bicarb_1,tubLB,7.48,0.027,,,,
+2.35,Vs1A01_GlcNAc_bicarb_1,tubLB,7.3,0.055,,,,
+2.92,Vs1A01_GlcNAc_bicarb_1,tubLB,7.19,0.079,4.448,0.761,0.028,0.0
+4.05,Vs1A01_GlcNAc_bicarb_1,tubLB,6.73,0.177,,,,
+4.42,Vs1A01_GlcNAc_bicarb_1,tubLB,6.44,0.212,3.48,2.388,0.106,0.0
+4.92,Vs1A01_GlcNAc_bicarb_1,tubLB,5.8,0.26,,,,
+5.37,Vs1A01_GlcNAc_bicarb_1,tubLB,5.31,0.277,2.706,3.386,0.515,0.149
+5.95,Vs1A01_GlcNAc_bicarb_1,tubLB,5.14,0.298,2.492,3.63,0.661,0.304
+6.62,Vs1A01_GlcNAc_bicarb_1,tubLB,4.97,0.299,,,,
+7.42,Vs1A01_GlcNAc_bicarb_1,tubLB,4.8,0.301,,,,
+8.13,Vs1A01_GlcNAc_bicarb_1,tubLB,4.74,0.301,2.088,4.221,0.816,0.76
+10.13,Vs1A01_GlcNAc_bicarb_1,tubLB,4.63,0.299,1.924,4.52,0.744,1.046
+12.2,Vs1A01_GlcNAc_bicarb_1,tubLB,4.65,0.268,1.911,4.595,0.712,1.112

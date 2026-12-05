@@ -1,0 +1,27 @@
+Time (hours),Biological Replicate,Compartment,Escherichia coli NCM3722 PC (CFUs/mL),Pseudomonas putida A.3.12 PC (CFUs/mL)
+24.0,Average(Ec+Pp_glucose_M9-P4_static_cycle-ends),well2,1055000000.0,155000000.0
+48.0,Average(Ec+Pp_glucose_M9-P4_static_cycle-ends),well2,1088333333.333,261666666.667
+96.0,Average(Ec+Pp_glucose_M9-P4_static_cycle-ends),well2,776666666.667,515000000.0
+24.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_1,well2,920000000.0,120000000.0
+48.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_1,well2,990000000.0,360000000.0
+72.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_1,well2,770000000.0,360000000.0
+96.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_1,well2,610000000.0,330000000.0
+24.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_2,well2,990000000.0,170000000.0
+48.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_2,well2,930000000.0,170000000.0
+72.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_2,well2,990000000.0,850000000.0
+96.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_2,well2,780000000.0,530000000.0
+24.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_3,well2,960000000.0,200000000.0
+48.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_3,well2,1220000000.0,290000000.0
+72.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_3,well2,2140000000.0,910000000.0
+96.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_3,well2,980000000.0,850000000.0
+24.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_4,well2,930000000.0,120000000.0
+48.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_4,well2,1170000000.0,240000000.0
+72.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_4,well2,1150000000.0,540000000.0
+96.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_4,well2,730000000.0,640000000.0
+24.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_5,well2,1140000000.0,140000000.0
+48.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_5,well2,1170000000.0,260000000.0
+72.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_5,well2,1530000000.0,900000000.0
+96.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_5,well2,850000000.0,380000000.0
+24.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_6,well2,1390000000.0,180000000.0
+48.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_6,well2,1050000000.0,250000000.0
+96.0,Ec+Pp_glucose_M9-P4_static_cycle-ends_6,well2,710000000.0,360000000.0
