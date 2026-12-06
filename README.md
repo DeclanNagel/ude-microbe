@@ -32,7 +32,8 @@ The system tracks three state variables over time $t$:
 
 ## Results & Visualization
 
-![Mechanistic Baseline vs. Hybrid UDE Fit](assets/ude_fit_comparison.png)
+<img width="2284" height="1093" alt="Screenshot 2026-12-05 at 6 38 02 PM" src="https://github.com/user-attachments/assets/af03964f-e3f0-4d99-aa8a-afec9ed87025" />
+
 
 * **Baseline vs. UDE comparison:** The script logs RMSEs for biomass (`X`), substrate (`S`), and inhibitor proxy (`I`) for both the mechanistic-only rollout and the hybrid UDE rollout.
 * *(Optional—fill in once recorded)*: On `Cf_GlcNAc_M9-P32_tube.csv` (single replicate/compartment), mechanistic RMSEs were `X = ...`, `S = ...`, `I = ...`, and hybrid UDE RMSEs were `X = ...`, `S = ...`, `I = ...`.
